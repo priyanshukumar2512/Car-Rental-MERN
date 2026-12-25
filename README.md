@@ -1,16 +1,67 @@
-# React + Vite
+# Car Rental – MERN Stack Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack car rental web application built using the MERN stack. The application allows users to explore available cars and manage their bookings, while owners can manage their vehicle listings and reservations.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Browse available rental cars.
+- View individual car details.
+- User authentication.
+- Book rental cars.
+- Manage user bookings.
+- Owner dashboard.
+- Add and manage car listings.
+- Manage customer bookings.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Frontend**
+- React.js
+- Vite
+- Tailwind CSS
 
-## Expanding the ESLint configuration
+**Backend**
+- Node.js
+- Express.js
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Database**
+- MongoDB
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/priyanshukumar2512/Car-Rental-MERN.git
+```
+
+### 2. Install frontend dependencies
+
+```bash
+cd Car-Rental-MERN/client
+npm install
+```
+
+### 3. Install backend dependencies
+
+Navigate to the backend folder and run:
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create `.env` files for the frontend and backend as required by your application.
+
+Never commit actual credentials or secret keys.
+
+### 5. Run the application
+
+Start the backend and frontend using their respective development commands.
+
+## Author
+
+Priyanshu Kumar
+
+GitHub: https://github.com/priyanshukumar2512
